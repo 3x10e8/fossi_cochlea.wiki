@@ -6,7 +6,7 @@ Try running `make setup`, which will most likely error out on the OPEN_PDKS comm
 Now make setup should grab the latest openlane and corresponding open_pdks.
 
 Next, navigate to `cd dependencies/openlane_src`.
-There's a Makefile here that we would update:
+There's a Makefile here that we would update. This is read-only so the update may have to be made under sudo:
 ```
 ENV_START = docker run --rm\
 	-v $(OPENLANE_DIR):/openlane\
