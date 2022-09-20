@@ -1,6 +1,7 @@
 Setting up OpenROAD GUI:
 `cd <caravel_user_project clone>`
 Edit the Makefile to use the latest OPENLANE_TAG from https://hub.docker.com/r/efabless/openlane/tags
+
 Try running `make setup`, which will most likely error out on the OPEN_PDKS commit. Update that on the Makefile too.
 Now make setup should grab the latest openlane.
 
